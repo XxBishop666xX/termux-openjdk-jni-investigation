@@ -1,0 +1,8 @@
+jdk-test/
+*.log
+*.jar
+*.class
+*.so
+*.original
+core
+core.*
